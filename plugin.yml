@@ -1,0 +1,25 @@
+name: FacuCrates
+version: '1.0'
+main: com.facumc.crates.FacuCrates
+api-version: '1.21'
+commands:
+  crearcrate:
+    description: Convierte el bloque que miras en una caja misteriosa
+    usage: /crearcrate nombre
+    permission: facucrates.admin
+  eliminarcrate:
+    description: Elimina una caja misteriosa existente
+    usage: /eliminarcrate nombre
+    permission: facucrates.admin
+  vincularllave:
+    description: Vincula el item de tu mano como llave de una caja
+    usage: /vincularllave nombre_caja
+    permission: facucrates.admin
+  darllave:
+    description: Entrega llaves de una caja a un jugador
+    usage: /darllave jugador nombre_caja [cantidad]
+    permission: facucrates.admin
+  facucrates:
+    description: Recarga la configuracion del plugin
+    usage: /facucrates reload
+    permission: facucrates.admin
