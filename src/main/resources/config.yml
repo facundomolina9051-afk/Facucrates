@@ -1,0 +1,4 @@
+# Configuracion de FacuCrates
+# Las cajas, ubicaciones, llaves y premios se guardan aqui automaticamente
+# cuando usas /crearcrate, /vincularllave o editas el cofre en el juego.
+crates: {}
